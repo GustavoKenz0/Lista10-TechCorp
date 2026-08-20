@@ -28,6 +28,16 @@ public class Funcionario {
         return Objects.hashCode(matricula);
     }
 
+    //ToString
+    @Override
+    public String toString() {
+        return "Funcionario{" +
+                "matricula='" + matricula + '\'' +
+                ", nome='" + nome + '\'' +
+                ", cargo='" + cargo + '\'' +
+                '}';
+    }
+
     //GETTERS
     public String getMatricula() {
         return matricula;
