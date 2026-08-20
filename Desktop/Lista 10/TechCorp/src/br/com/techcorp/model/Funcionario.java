@@ -1,5 +1,7 @@
 package br.com.techcorp.model;
 
+import java.util.Objects;
+
 public class Funcionario {
     private String matricula;
     private String nome;
@@ -10,6 +12,20 @@ public class Funcionario {
         this.matricula = matricula;
         this.nome = nome;
         this.cargo = cargo;
+    }
+
+    //Equals
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Funcionario that = (Funcionario) o;
+        return Objects.equals(matricula, that.matricula);
+    }
+
+    //HashCode
+    @Override
+    public int hashCode() {
+        return Objects.hashCode(matricula);
     }
 
     //GETTERS
